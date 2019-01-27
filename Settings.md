@@ -1,7 +1,6 @@
 # ZunoZap Settings
 
 ![Settings](https://i.imgur.com/neTaZEX.png)
-![Settings Menu](https://i.imgur.com/EkfctdO.png)
 
 _This is the current Settings menu in ZunoZap._
 
