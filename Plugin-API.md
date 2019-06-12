@@ -1,4 +1,4 @@
-ZunoZap provides an API for developing Plugins! Your plugin's main class should extend the class [me.isaiah.zunozap.plugin.PluginBase](https://github.com/ZunoZap/zunozap/blob/master/ZunoZap/src/main/java/me/isaiah/zunozap/plugin/PluginBase.java) & should have a `plugin.txt` file containing the main class that extends the [Plugin](https://github.com/ZunoZap/zunozap/blob/master/ZunoZap/src/main/java/com/zunozap/api/Plugin.java) class.
+ZunoZap provides an API for developing Plugins! Your plugin's main class should extend the class [com.zunozap.api.Plugin](https://github.com/ZunoZap/zunozap/blob/master/ZunoZap/src/main/java/me/isaiah/zunozap/plugin/PluginBase.java) & should have a `plugin.txt` file containing your class that extends [Plugin](https://github.com/ZunoZap/zunozap/blob/master/ZunoZap/src/main/java/com/zunozap/api/Plugin.java).
 
 Example `plugin.txt`:
 
